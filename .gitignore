@@ -1,0 +1,19 @@
+# Archivos de coordenadas RPA
+REPORTE_COORDENADAS_*.txt
+REPORTE_NC 1.py
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Configuración local
+.env
+
+# Archivos temporales de Windows
+Thumbs.db
+desktop.ini
