@@ -17,3 +17,6 @@ venv/
 # Archivos temporales de Windows
 Thumbs.db
 desktop.ini
+
+#Carpeta Codigos Prueba
+Codigo_Limpieza_Pruebas/
